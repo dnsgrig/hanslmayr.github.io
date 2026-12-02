@@ -5,6 +5,20 @@ permalink: /news/
 author_profile: true
 ---
 ---
+<img align="left" src="https://hanslmayr.github.io/images/SFN26_Simons_pics_47.jpeg" width="300 px" style="padding: 20px">
+
+01/12/26  Exciting news alert! Prof. Simon Hanslmayr, Dr. Eleonora Marcantoni, Ying Yao, and Yuxin Li attended this year's **Society for Neuroscience (SfN) conference** in Washington, D.C.<br>
+Have a look at their posters!
+[Ele's poster](https://hanslmayr.github.io/images/Ele_poster.png), 
+[Ying's poster](https://hanslmayr.github.io/images/Ying_poster.png), 
+[Yuxin's poster](https://hanslmayr.github.io/images/Yuxin_poster.png), 
+[Xiangshu's poster](https://hanslmayr.github.io/images/Xiangshu_poster.png).
+<br>
+<br>
+<br>
+<br>
+
+
 <img align="left" src="https://hanslmayr.github.io/images/New2team.png" width="100 px" style="padding: 20px">
 
 05/11/26 Exciting news alert! **Jil Bahlig**, MSc visiting student from Maastricht University joined the NOT CoOL Lab today! Supervised by Dr. Eleonora Marcantoni, Prof. Simon Hanslmayr, and Prof. Sanne ten Oever, she will use magnetoencephalography (MEG) to investigate how ongoing hippocampal theta phase influences the ability of sensory stimulation to entrain theta rhythms and improve episodic memory. Welcome to the lab, Jil!
