@@ -6,7 +6,7 @@ author_profile: true
 ---
 ---
 <img align="left" src="https://hanslmayr.github.io/images/SFN26_Simons_pics_47.jpeg" width="300 px" style="padding: 20px">
-
+<br>
 01/12/26  Exciting news alert! Prof. Simon Hanslmayr, Dr. Eleonora Marcantoni, Ying Yao, and Yuxin Li attended this year's **Society for Neuroscience (SfN) conference** in Washington, D.C.<br>
 Have a look at their posters!
 [Ele's poster](https://hanslmayr.github.io/images/Ele_poster.png), 
@@ -17,7 +17,7 @@ Have a look at their posters!
 <br>
 <br>
 <br>
-
+<br>
 
 <img align="left" src="https://hanslmayr.github.io/images/New2team.png" width="100 px" style="padding: 20px">
 
